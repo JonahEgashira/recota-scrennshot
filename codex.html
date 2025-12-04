@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <title>Recota App Store Screenshots</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", system-ui, sans-serif;
+      background: #e9f2ff;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 40px 0;
+      gap: 40px;
+    }
+
+    .appshot {
+      width: 1242px;
+      height: 2688px;
+      background: radial-gradient(circle at top, #f7fbff 0%, #e3f1ff 40%, #d9ecff 100%);
+      border-radius: 64px;
+      box-shadow: 0 40px 80px rgba(26, 86, 219, 0.18);
+      padding: 160px 140px 180px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      color: #0f172a;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .appshot-header {
+      max-width: 830px;
+    }
+
+    .tagline {
+      font-size: 32px;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: #3b82f6;
+      margin-bottom: 32px;
+    }
+
+    .title {
+      font-size: 72px;
+      line-height: 1.15;
+      font-weight: 800;
+      margin-bottom: 28px;
+    }
+
+    .subtitle {
+      font-size: 32px;
+      line-height: 1.6;
+      color: #334155;
+    }
+
+    .device-wrapper {
+      position: relative;
+      width: 100%;
+      display: flex;
+      justify-content: center;
+      align-items: flex-end;
+      margin-top: 40px;
+    }
+
+    .device {
+      width: 860px;
+      max-width: 100%;
+      aspect-ratio: 9 / 19.5;
+      background: #f8fbff;
+      border-radius: 72px;
+      padding: 30px;
+      box-shadow:
+        0 32px 60px rgba(15, 23, 42, 0.18),
+        0 0 0 2px rgba(148, 163, 184, 0.25);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .device img {
+      width: 100%;
+      height: 100%;
+      border-radius: 56px;
+      object-fit: cover;
+      display: block;
+    }
+
+    /* Puppeteer スクショ用: device::before を無効化 */
+    .device::before {
+      content: none;
+    }
+
+    /* 右下に小さく特徴を置くラベル */
+    .feature-label {
+      position: absolute;
+      right: 80px;
+      bottom: 120px;
+      padding: 20px 28px;
+      background: rgba(15, 23, 42, 0.85);
+      color: #e5f0ff;
+      border-radius: 999px;
+      font-size: 26px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      backdrop-filter: blur(10px);
+    }
+
+    .feature-dot {
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #38bdf8, #3b82f6);
+      box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.35);
+    }
+
+    /* 各スクリーン固有の軽い変化（グラデの方向など） */
+    .appshot-1 {
+      background: radial-gradient(circle at top left, #f7fbff 0%, #e0f2ff 40%, #cfe7ff 100%);
+    }
+
+    .appshot-2 {
+      background: radial-gradient(circle at top right, #f8fbff 0%, #e3f2ff 35%, #c8e4ff 100%);
+    }
+
+    .appshot-3 {
+      background: radial-gradient(circle at center, #f9fcff 0%, #e5f3ff 40%, #d3e7ff 100%);
+    }
+
+    .appshot-4 {
+      background: radial-gradient(circle at bottom, #f8fbff 0%, #e1f1ff 35%, #c9e3ff 100%);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- 1枚目：録音しながらリアルタイム文字起こし -->
+  <section class="appshot appshot-1">
+    <header class="appshot-header">
+      <div class="tagline">Recota</div>
+      <h1 class="title">録音しながら<br/>リアルタイム文字起こし</h1>
+      <p class="subtitle">
+        会議・授業・インタビューなど、話したそばからテキスト化。<br/>
+        手書きメモいらずで、内容の把握に集中できます。
+      </p>
+    </header>
+
+    <div class="device-wrapper">
+      <div class="device">
+        <!-- 録音中のスクショを使用 -->
+        <img src="recota1.png" alt="Recota 録音画面のスクリーンショット" />
+      </div>
+    </div>
+
+    <div class="feature-label">
+      <span class="feature-dot"></span>
+      <span>ワンタップで録音＆文字起こし開始</span>
+    </div>
+  </section>
+
+  <!-- 2枚目：会議の内容を一字一句まで記録 -->
+  <section class="appshot appshot-2">
+    <header class="appshot-header">
+      <div class="tagline">高精度テキスト化</div>
+      <h1 class="title">長時間の会議も<br/>一字一句までしっかり記録</h1>
+      <p class="subtitle">
+        タイムライン付きの文字起こしで、聞き返したい場面にすぐアクセス。<br/>
+        オフライン対応の音声認識で、通信環境を選びません。
+      </p>
+    </header>
+
+    <div class="device-wrapper">
+      <div class="device">
+        <!-- 詳細な文字起こしビューのスクショを使用 -->
+        <img src="recota2.png" alt="Recota 文字起こし画面のスクリーンショット" />
+      </div>
+    </div>
+
+    <div class="feature-label">
+      <span class="feature-dot"></span>
+      <span>タイムスタンプ付きで後から探しやすい</span>
+    </div>
+  </section>
+
+  <!-- 3枚目：要点の自動要約 -->
+  <section class="appshot appshot-3">
+    <header class="appshot-header">
+      <div class="tagline">AIサマリー</div>
+      <h1 class="title">会議の要点を<br/>自動でスマートに要約</h1>
+      <p class="subtitle">
+        長い議論も、重要ポイントだけをすぐに確認。<br/>
+        次のアクションや決定事項を見落とさず、素早く共有できます。
+      </p>
+    </header>
+
+    <div class="device-wrapper">
+      <div class="device">
+        <!-- 要約ビューのスクショを使用 -->
+        <img src="recota3.png" alt="Recota 要約画面のスクリーンショット" />
+      </div>
+    </div>
+
+    <div class="feature-label">
+      <span class="feature-dot"></span>
+      <span>【会議の要点】を自動で抽出</span>
+    </div>
+  </section>
+
+  <!-- 4枚目：ライブラリ管理 -->
+  <section class="appshot appshot-4">
+    <header class="appshot-header">
+      <div class="tagline">ライブラリ管理</div>
+      <h1 class="title">録音・文字起こし・要約を<br/>すべて一元管理</h1>
+      <p class="subtitle">
+        会議、講義、面接などをライブラリで整理。<br/>
+        タイトルや日付からすぐに探せて、必要な情報にすぐアクセスできます。
+      </p>
+    </header>
+
+    <div class="device-wrapper">
+      <div class="device">
+        <!-- ライブラリ一覧のスクショを使用 -->
+        <img src="recota4.png" alt="Recota ライブラリ画面のスクリーンショット" />
+      </div>
+    </div>
+
+    <div class="feature-label">
+      <span class="feature-dot"></span>
+      <span>用途ごとに録音を整理・検索</span>
+    </div>
+  </section>
+
+</body>
+</html>
